@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>FitTrack 🏃</h1>
+        <p>Your daily fitness companion</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Today's Overview</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Steps</h3>
+                    <p id="steps">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Calories Burned</h3>
+                    <p id="calories">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Workout Minutes</h3>
+                    <p id="minutes">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Log Your Activity</h2>
+
+            <form id="fitnessForm">
+                <label>Activity Type</label>
+                <select id="activity" required>
+                    <option value="">Select Activity</option>
+                    <option>Walking</option>
+                    <option>Running</option>
+                    <option>Cycling</option>
+                    <option>Yoga</option>
+                    <option>Gym</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Steps</label>
+                <input type="number" id="stepInput" min="0" value="0" required>
+
+                <label>Calories Burned</label>
+                <input type="number" id="calorieInput" min="0" required>
+
+                <label>Workout Duration (minutes)</label>
+                <input type="number" id="minuteInput" min="0" required>
+
+                <button type="submit">Add Activity</button>
+            </form>
+        </section>
+
+        <section class="progress">
+            <h2>Weekly Progress</h2>
+            <canvas id="fitnessChart"></canvas>
+        </section>
+
+        <section class="history">
+            <h2>Workout History</h2>
+            <div id="historyList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 FitTrack | Stay Active, Stay Healthy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

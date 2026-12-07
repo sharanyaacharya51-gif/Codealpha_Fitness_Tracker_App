@@ -1,0 +1,221 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5eaff, #e8f3ff, #fff0f5);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(120deg, #7952d4, #c45dbb, #f18aaf);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 0 0 35px 35px;
+    box-shadow: 0 8px 25px #9c68ce45;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.95;
+}
+
+/* Main container */
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+section {
+    background: rgba(255,255,255,0.95);
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 20px;
+    box-shadow: 0 6px 25px #7456a51a;
+}
+
+h2 {
+    margin-bottom: 22px;
+    color: #7045b9;
+    font-size: 23px;
+}
+
+/* Dashboard cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 28px 15px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:nth-child(1) {
+    background: linear-gradient(135deg, #e2f6ff, #c6e8ff);
+    border-bottom: 5px solid #46a7e8;
+}
+
+.card:nth-child(2) {
+    background: linear-gradient(135deg, #fff0df, #ffdab8);
+    border-bottom: 5px solid #f49a43;
+}
+
+.card:nth-child(3) {
+    background: linear-gradient(135deg, #f4e6ff, #e2ceff);
+    border-bottom: 5px solid #a16be0;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #51456c;
+}
+
+.card p {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.card:nth-child(1) p {
+    color: #2788cc;
+}
+
+.card:nth-child(2) p {
+    color: #e77c27;
+}
+
+.card:nth-child(3) p {
+    color: #8b55c8;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #51456c;
+}
+
+input, select {
+    padding: 14px;
+    border: 2px solid #eee3fa;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    background: #fcfaff;
+}
+
+input:focus, select:focus {
+    border-color: #a16be0;
+}
+
+/* Button */
+
+button {
+    background: linear-gradient(120deg, #7952d4, #d15caa);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px #9b62c94a;
+}
+
+/* Chart */
+
+#fitnessChart {
+    max-height: 350px;
+}
+
+/* Workout history */
+
+.history-item {
+    background: linear-gradient(120deg, #f0e8ff, #fff0f7);
+    padding: 17px;
+    margin-bottom: 13px;
+    border-radius: 12px;
+    border-left: 5px solid #a16be0;
+}
+
+.history-item strong {
+    color: #7045b9;
+    font-size: 16px;
+}
+
+.history-item p {
+    margin: 7px 0;
+    font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+    background: linear-gradient(120deg, #7952d4, #c45dbb);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
